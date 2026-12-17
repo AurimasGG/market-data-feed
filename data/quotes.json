@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:52:50.696806+00:00",
+  "generated_at": "2026-12-17T13:58:45.357874+00:00",
   "quotes": [
     {
       "id": "AAPL",
@@ -10,14 +10,14 @@
       "open": 327.32000732421875,
       "high": 327.3800048828125,
       "low": 326.1600036621094,
-      "volume": 2434555.0,
+      "volume": 2434519.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 4745774782176.88,
       "year_high": 360.8299865722656,
       "year_low": 243.4199981689453,
-      "previous_close": 327.3,
+      "previous_close": 326.91,
       "currency": "USD",
-      "pct_change": -0.2474823604109444
+      "pct_change": -0.1284787145162336
     },
     {
       "id": "MSFT",
@@ -25,7 +25,7 @@
       "source": "yfinance",
       "query": "MSFT",
       "price": 421.8699951171875,
-      "open": 423.2099914550781,
+      "open": 423.2300109863281,
       "high": 423.260009765625,
       "low": 421.1600036621094,
       "volume": 1273242.0,
@@ -33,9 +33,9 @@
       "market_cap": 3136007760820.332,
       "year_high": 559.1500244140625,
       "year_low": 349.20001220703125,
-      "previous_close": 420.6505,
+      "previous_close": 424.5,
       "currency": "USD",
-      "pct_change": 0.28990696960717877
+      "pct_change": -0.6195535648557127
     },
     {
       "id": "NVDA",
@@ -46,14 +46,14 @@
       "open": 123.5999984741211,
       "high": 123.61000061035156,
       "low": 123.0,
-      "volume": 6673636.0,
+      "volume": 6644420.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 2958719970703.125,
       "year_high": 243.3699951171875,
       "year_low": 118.25,
-      "previous_close": 118.33,
+      "previous_close": 124.7804,
       "currency": "USD",
-      "pct_change": 3.9972936352520527
+      "pct_change": -1.3787441308140136
     },
     {
       "id": "GOOGL",
@@ -64,14 +64,14 @@
       "open": 266.2300109863281,
       "high": 266.260009765625,
       "low": 265.7099914550781,
-      "volume": 1258598.0,
+      "volume": 1258124.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 3270204000000.0,
       "year_high": 408.6099853515625,
       "year_low": 259.0,
-      "previous_close": 261.0,
+      "previous_close": 267.1552,
       "currency": "USD",
-      "pct_change": 1.8735688308189724
+      "pct_change": -0.47357691392960755
     },
     {
       "id": "AMZN",
@@ -79,17 +79,17 @@
       "source": "yfinance",
       "query": "AMZN",
       "price": 250.08999633789062,
-      "open": 250.63999938964844,
+      "open": 250.6300048828125,
       "high": 250.63999938964844,
       "low": 249.94000244140625,
-      "volume": 1502217.0,
+      "volume": 1510573.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 2706420314010.7656,
       "year_high": 287.20001220703125,
       "year_low": 196.0,
-      "previous_close": 250.0238,
+      "previous_close": 250.3633,
       "currency": "USD",
-      "pct_change": 0.026476014639653656
+      "pct_change": -0.10916282942003974
     },
     {
       "id": "META",
@@ -100,14 +100,14 @@
       "open": 679.4600219726562,
       "high": 679.5599975585938,
       "low": 677.3200073242188,
-      "volume": 405244.0,
+      "volume": 405210.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 1732901439172.1729,
       "year_high": 779.8200073242188,
       "year_low": 520.260009765625,
-      "previous_close": 656.2145,
+      "previous_close": 679.1633,
       "currency": "USD",
-      "pct_change": 3.365589726068041
+      "pct_change": -0.12711408390755352
     },
     {
       "id": "BRK.B",
@@ -123,9 +123,9 @@
       "market_cap": 1185842863975.9082,
       "year_high": 596.9199829101562,
       "year_low": 464.010009765625,
-      "previous_close": 554.0,
+      "previous_close": 556.61,
       "currency": "USD",
-      "pct_change": 0.6768953068592154
+      "pct_change": 0.20481126821292328
     },
     {
       "id": "LLY",
@@ -141,9 +141,9 @@
       "market_cap": 1185679605166.3872,
       "year_high": 1475.25,
       "year_low": 850.510009765625,
-      "previous_close": 1346.5,
+      "previous_close": 1330.9937,
       "currency": "USD",
-      "pct_change": -1.545492654567393
+      "pct_change": -0.39848111931333197
     },
     {
       "id": "AVGO",
@@ -159,9 +159,9 @@
       "market_cap": 1721752784745.0906,
       "year_high": 495.0,
       "year_low": 278.0,
-      "previous_close": 348.7876,
+      "previous_close": 364.6,
       "currency": "USD",
-      "pct_change": 3.137270644463319
+      "pct_change": -1.335707354270954
     },
     {
       "id": "JPM",
@@ -177,9 +177,9 @@
       "market_cap": 775464558656.7766,
       "year_high": 366.5,
       "year_low": 279.1000061035156,
-      "previous_close": 290.04,
+      "previous_close": 292.71,
       "currency": "USD",
-      "pct_change": 0.5654367245142788
+      "pct_change": -0.35188661959575374
     },
     {
       "id": "UNH",
@@ -195,9 +195,9 @@
       "market_cap": 303644146790.7904,
       "year_high": 461.6199951171875,
       "year_low": 255.97000122070312,
-      "previous_close": 334.88,
+      "previous_close": 339.75,
       "currency": "USD",
-      "pct_change": 1.176543037571287
+      "pct_change": -0.2737285285596025
     },
     {
       "id": "V",
@@ -213,9 +213,9 @@
       "market_cap": 781066773550.029,
       "year_high": 442.2300109863281,
       "year_low": 293.8900146484375,
-      "previous_close": 417.0,
+      "previous_close": 419.1,
       "currency": "USD",
-      "pct_change": 0.44364654760566946
+      "pct_change": -0.05965017811605522
     },
     {
       "id": "TSLA",
@@ -231,9 +231,9 @@
       "market_cap": 1437064669197.4722,
       "year_high": 498.8299865722656,
       "year_low": 297.3800048828125,
-      "previous_close": 364.9,
+      "previous_close": 366.01,
       "currency": "USD",
-      "pct_change": -0.4001089500119792
+      "pct_change": -0.7021659404370717
     },
     {
       "id": "XOM",
@@ -249,9 +249,9 @@
       "market_cap": 599237752126.0021,
       "year_high": 188.5,
       "year_low": 115.62999725341797,
-      "previous_close": 146.7,
+      "previous_close": 147.082,
       "currency": "USD",
-      "pct_change": 0.02727027482214428
+      "pct_change": -0.23251961955639278
     },
     {
       "id": "MA",
@@ -267,9 +267,9 @@
       "market_cap": 559852630662.3289,
       "year_high": 682.1599731445312,
       "year_low": 464.5199890136719,
-      "previous_close": 638.7,
+      "previous_close": 642.5,
       "currency": "USD",
-      "pct_change": 0.560518130088461
+      "pct_change": -0.0342366853112841
     },
     {
       "id": "PG",
@@ -285,9 +285,9 @@
       "market_cap": 400466568618.21484,
       "year_high": 178.24000549316406,
       "year_low": 137.6199951171875,
-      "previous_close": 172.51,
+      "previous_close": 172.42,
       "currency": "USD",
-      "pct_change": 0.15651195831944964
+      "pct_change": 0.20879177548827066
     },
     {
       "id": "JNJ",
@@ -298,14 +298,14 @@
       "open": 253.44000244140625,
       "high": 253.63999938964844,
       "low": 253.3800048828125,
-      "volume": 314990.0,
+      "volume": 314703.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 610253152431.0,
       "year_high": 290.25,
       "year_low": 200.91000366210938,
-      "previous_close": 255.6997,
+      "previous_close": 253.37,
       "currency": "USD",
-      "pct_change": -0.8993777088966648
+      "pct_change": 0.011837982588458473
     },
     {
       "id": "COST",
@@ -321,9 +321,9 @@
       "market_cap": 449796755843.99414,
       "year_high": 1123.6700439453125,
       "year_low": 846.7999877929688,
-      "previous_close": 1011.08,
+      "previous_close": 1010.5758,
       "currency": "USD",
-      "pct_change": 0.20571795946227045
+      "pct_change": 0.2557129454842766
     },
     {
       "id": "ORCL",
@@ -336,12 +336,12 @@
       "low": 112.37000274658203,
       "volume": 866049.0,
       "ts": "2026-12-16T20:59:00+00:00",
-      "market_cap": 350492732822.6261,
+      "market_cap": 352936625991.50085,
       "year_high": 250.25,
       "year_low": 92.2699966430664,
-      "previous_close": 106.97,
+      "previous_close": 112.03,
       "currency": "USD",
-      "pct_change": 5.094884705006364
+      "pct_change": 0.3481194045749536
     },
     {
       "id": "HD",
@@ -357,9 +357,9 @@
       "market_cap": 327834385755.94946,
       "year_high": 397.6300048828125,
       "year_low": 277.1499938964844,
-      "previous_close": 330.036,
+      "previous_close": 328.55,
       "currency": "USD",
-      "pct_change": -0.5047948959545301
+      "pct_change": -0.054787667877798096
     },
     {
       "id": "MRK",
@@ -375,9 +375,9 @@
       "market_cap": 331008549060.4259,
       "year_high": 156.9199981689453,
       "year_low": 98.86000061035156,
-      "previous_close": 135.94,
+      "previous_close": 133.97,
       "currency": "USD",
-      "pct_change": -1.2946942211407575
+      "pct_change": 0.15674604447357687
     },
     {
       "id": "WMT",
@@ -393,9 +393,9 @@
       "market_cap": 945702862334.6653,
       "year_high": 135.16000366210938,
       "year_low": 102.1500015258789,
-      "previous_close": 120.45,
+      "previous_close": 119.24,
       "currency": "USD",
-      "pct_change": -0.8966353286990247
+      "pct_change": 0.10902612091749919
     },
     {
       "id": "ADBE",
@@ -411,9 +411,9 @@
       "market_cap": 78338175524.90234,
       "year_high": 359.6700134277344,
       "year_low": 190.1199951171875,
-      "previous_close": 198.5,
+      "previous_close": 200.98,
       "currency": "USD",
-      "pct_change": 1.4206586016215272
+      "pct_change": 0.16917470604973506
     },
     {
       "id": "KO",
@@ -429,9 +429,9 @@
       "market_cap": 400679180856.2272,
       "year_high": 100.55999755859375,
       "year_low": 67.2699966430664,
-      "previous_close": 93.31,
+      "previous_close": 93.03,
       "currency": "USD",
-      "pct_change": -0.21969418397428386
+      "pct_change": 0.08062276355325082
     },
     {
       "id": "PEP",
@@ -447,9 +447,9 @@
       "market_cap": 185469070938.71155,
       "year_high": 171.47999572753906,
       "year_low": 123.47000122070312,
-      "previous_close": 136.6769,
+      "previous_close": 135.62,
       "currency": "USD",
-      "pct_change": -0.39282469118889773
+      "pct_change": 0.3834238236605447
     },
     {
       "id": "BAC",
@@ -465,9 +465,9 @@
       "market_cap": 308991350865.5733,
       "year_high": 65.2300033569336,
       "year_low": 43.54999923706055,
-      "previous_close": 44.2788,
+      "previous_close": 44.8,
       "currency": "USD",
-      "pct_change": 1.086746527758664
+      "pct_change": -0.0892894608633843
     },
     {
       "id": "TMO",
@@ -483,9 +483,9 @@
       "market_cap": 258786812527.49878,
       "year_high": 727.5599975585938,
       "year_low": 435.2699890136719,
-      "previous_close": 661.0,
+      "previous_close": 697.99,
       "currency": "USD",
-      "pct_change": 5.61573299806164
+      "pct_change": 0.0186242091129607
     },
     {
       "id": "CSCO",
@@ -496,14 +496,14 @@
       "open": 120.41000366210938,
       "high": 120.44000244140625,
       "low": 120.05999755859375,
-      "volume": 905957.0,
+      "volume": 905257.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 473685155323.2985,
       "year_high": 130.3699951171875,
       "year_low": 72.80000305175781,
-      "previous_close": 119.0,
+      "previous_close": 120.35,
       "currency": "USD",
-      "pct_change": 0.9327736221441674
+      "pct_change": -0.1994178559604709
     },
     {
       "id": "NFLX",
@@ -519,9 +519,9 @@
       "market_cap": 244737017553.0439,
       "year_high": 108.94999694824219,
       "year_low": 56.560001373291016,
-      "previous_close": 58.41,
+      "previous_close": 59.53,
       "currency": "USD",
-      "pct_change": 2.011640274734905
+      "pct_change": 0.09238885347329084
     },
     {
       "id": "CRM",
@@ -537,9 +537,9 @@
       "market_cap": 124788923400.8789,
       "year_high": 269.1099853515625,
       "year_low": 146.32000732421875,
-      "previous_close": 159.81,
+      "previous_close": 156.7514,
       "currency": "USD",
-      "pct_change": -1.9085198004906267
+      "pct_change": 0.005482890000307883
     },
     {
       "id": "MCD",
@@ -555,9 +555,9 @@
       "market_cap": 196913943576.0,
       "year_high": 341.75,
       "year_low": 229.1999969482422,
-      "previous_close": 282.1357,
+      "previous_close": 278.9008,
       "currency": "USD",
-      "pct_change": -1.123822211123715
+      "pct_change": 0.023017624148313764
     },
     {
       "id": "ABBV",
@@ -573,9 +573,9 @@
       "market_cap": 502886839057.0,
       "year_high": 302.9800109863281,
       "year_low": 190.75,
-      "previous_close": 280.53,
+      "previous_close": 283.83,
       "currency": "USD",
-      "pct_change": 1.4044848040149605
+      "pct_change": 0.22548751742350603
     },
     {
       "id": "ACN",
@@ -591,9 +591,9 @@
       "market_cap": 130493904621.92459,
       "year_high": 291.0899963378906,
       "year_low": 118.1500015258789,
-      "previous_close": 227.52,
+      "previous_close": 220.7,
       "currency": "USD",
-      "pct_change": -2.8744744516793874
+      "pct_change": 0.1268671171450242
     },
     {
       "id": "LIN",
@@ -609,9 +609,9 @@
       "market_cap": 223991568293.105,
       "year_high": 548.2000122070312,
       "year_low": 417.19000244140625,
-      "previous_close": 487.88,
+      "previous_close": 486.06,
       "currency": "USD",
-      "pct_change": -0.008199488011262357
+      "pct_change": 0.3662091795026523
     },
     {
       "id": "CAT",
@@ -627,9 +627,9 @@
       "market_cap": 249219517219.96655,
       "year_high": 1073.4599609375,
       "year_low": 508.1099853515625,
-      "previous_close": 527.29,
+      "previous_close": 546.99,
       "currency": "USD",
-      "pct_change": 3.2619602560972183
+      "pct_change": -0.45704853208011764
     },
     {
       "id": "DHR",
@@ -637,7 +637,7 @@
       "source": "yfinance",
       "query": "DHR",
       "price": 231.1199951171875,
-      "open": 231.52000427246094,
+      "open": 231.5500030517578,
       "high": 231.60000610351562,
       "low": 231.1199951171875,
       "volume": 101791.0,
@@ -645,9 +645,9 @@
       "market_cap": 162684469525.2102,
       "year_high": 242.8000030517578,
       "year_low": 160.92999267578125,
-      "previous_close": 221.93,
+      "previous_close": 231.24,
       "currency": "USD",
-      "pct_change": 4.140943142967379
+      "pct_change": -0.05189624754043942
     },
     {
       "id": "TXN",
@@ -663,9 +663,9 @@
       "market_cap": 249696885473.69824,
       "year_high": 334.0299987792969,
       "year_low": 173.44000244140625,
-      "previous_close": 258.0,
+      "previous_close": 273.26,
       "currency": "USD",
-      "pct_change": 5.837208356044088
+      "pct_change": -0.07319126158465972
     },
     {
       "id": "NKE",
@@ -681,9 +681,9 @@
       "market_cap": 49891523792.75014,
       "year_high": 68.48999786376953,
       "year_low": 31.969999313354492,
-      "previous_close": 33.77,
+      "previous_close": 33.6197,
       "currency": "USD",
-      "pct_change": -0.5330170192837214
+      "pct_change": -0.0883406080723792
     },
     {
       "id": "AMAT",
@@ -699,9 +699,9 @@
       "market_cap": 239995191593.65457,
       "year_high": 739.6699829101562,
       "year_low": 252.22999572753906,
-      "previous_close": 289.12,
+      "previous_close": 306.49,
       "currency": "USD",
-      "pct_change": 5.406059767570559
+      "pct_change": -0.5677183594897106
     },
     {
       "id": "INTU",
@@ -712,14 +712,14 @@
       "open": 270.3699951171875,
       "high": 270.3699951171875,
       "low": 269.8500061035156,
-      "volume": 104767.0,
+      "volume": 104680.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 71107748890.03442,
       "year_high": 679.260009765625,
       "year_low": 252.83999633789062,
-      "previous_close": 273.5,
+      "previous_close": 270.5,
       "currency": "USD",
-      "pct_change": -1.3309011511654534
+      "pct_change": -0.23660430626155637
     },
     {
       "id": "QCOM",
@@ -730,14 +730,14 @@
       "open": 157.7449951171875,
       "high": 157.75,
       "low": 157.0500030517578,
-      "volume": 705271.0,
+      "volume": 705133.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 168214707183.8379,
       "year_high": 259.9200134277344,
       "year_low": 121.98999786376953,
-      "previous_close": 145.45,
+      "previous_close": 157.63,
       "currency": "USD",
-      "pct_change": 7.9752513246873935
+      "pct_change": -0.36794832724873494
     },
     {
       "id": "GE",
@@ -753,9 +753,9 @@
       "market_cap": 330879297718.3592,
       "year_high": 388.8399963378906,
       "year_low": 268.9100036621094,
-      "previous_close": 328.8816,
+      "previous_close": 321.77,
       "currency": "USD",
-      "pct_change": -2.639730466212986
+      "pct_change": -0.4879223647228592
     },
     {
       "id": "PM",
@@ -771,9 +771,9 @@
       "market_cap": 276053499403.5179,
       "year_high": 214.35000610351562,
       "year_low": 151.6300048828125,
-      "previous_close": 180.5,
+      "previous_close": 177.05,
       "currency": "USD",
-      "pct_change": -1.9113556499956719
+      "pct_change": 1.7236700289302576e-06
     },
     {
       "id": "UPS",
@@ -781,17 +781,17 @@
       "source": "yfinance",
       "query": "UPS",
       "price": 107.6500015258789,
-      "open": 107.80999755859375,
-      "high": 107.81999969482422,
-      "low": 107.61000061035156,
+      "open": 107.6500015258789,
+      "high": 107.6500015258789,
+      "low": 107.6500015258789,
       "volume": 121431.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 91694738749.46265,
       "year_high": 122.41000366210938,
       "year_low": 91.55999755859375,
-      "previous_close": 107.7591,
+      "previous_close": 107.69,
       "currency": "USD",
-      "pct_change": -0.10124293365580961
+      "pct_change": -0.037142236160359055
     },
     {
       "id": "HON",
@@ -802,7 +802,7 @@
       "open": 215.92999267578125,
       "high": 215.9499969482422,
       "low": 215.7899932861328,
-      "volume": 104812.0,
+      "volume": 104797.0,
       "ts": "2026-12-16T20:59:00+00:00",
       "market_cap": 68530399151.72107,
       "year_high": 260.2831726074219,
@@ -825,9 +825,9 @@
       "market_cap": 265313506965.91315,
       "year_high": 226.8800048828125,
       "year_low": 170.77999877929688,
-      "previous_close": 200.2152,
+      "previous_close": 197.0,
       "currency": "USD",
-      "pct_change": -1.8231370837947125
+      "pct_change": -0.22081094344860164
     },
     {
       "id": "UNP",
@@ -843,9 +843,9 @@
       "market_cap": 163864552212.0,
       "year_high": 315.989990234375,
       "year_low": 219.97999572753906,
-      "previous_close": 279.53,
+      "previous_close": 276.5,
       "currency": "USD",
-      "pct_change": -1.3630017455360188
+      "pct_change": -0.2820972077023032
     },
     {
       "id": "COP",
@@ -861,9 +861,9 @@
       "market_cap": 146065674024.24008,
       "year_high": 154.27999877929688,
       "year_low": 90.75,
-      "previous_close": 123.15,
+      "previous_close": 123.54,
       "currency": "USD",
-      "pct_change": 0.30044388393535293
+      "pct_change": -0.016191805839083084
     },
     {
       "id": "AMD",
@@ -879,9 +879,9 @@
       "market_cap": 752144569853.2871,
       "year_high": 658.52001953125,
       "year_low": 188.22000122070312,
-      "previous_close": 413.4433,
+      "previous_close": 458.07,
       "currency": "USD",
-      "pct_change": 9.785306448667663
+      "pct_change": -0.9103425466665871
     },
     {
       "id": "IBM",
@@ -897,94 +897,94 @@
       "market_cap": 253074987571.44272,
       "year_high": 332.4599914550781,
       "year_low": 199.19000244140625,
-      "previous_close": 265.0,
+      "previous_close": 267.52,
       "currency": "USD",
-      "pct_change": 1.0320699439858583
+      "pct_change": 0.08036234732451408
     },
     {
       "id": "BTC",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "BTC-USD",
-      "price": 45184.73828125,
-      "open": 45184.73828125,
-      "high": 45184.73828125,
-      "low": 45184.73828125,
+      "price": 45511.7890625,
+      "open": 45511.7890625,
+      "high": 45511.7890625,
+      "low": 45511.7890625,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 97860.6015625,
       "year_low": 40863.9296875,
-      "previous_close": 43979.16015625,
+      "previous_close": 43982.328125,
       "currency": "USD",
-      "pct_change": 2.7412486293890037
+      "pct_change": 3.4774442434088337
     },
     {
       "id": "ETH",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "ETH-USD",
-      "price": 1406.8599853515625,
-      "open": 1406.8599853515625,
-      "high": 1406.8599853515625,
-      "low": 1406.8599853515625,
+      "price": 1444.1800537109375,
+      "open": 1444.1800537109375,
+      "high": 1444.1800537109375,
+      "low": 1444.1800537109375,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 3397.897705078125,
       "year_low": 1245.5218505859375,
       "previous_close": 1358.699951171875,
       "currency": "USD",
-      "pct_change": 3.5445673003925204
+      "pct_change": 6.29131564075911
     },
     {
       "id": "BNB",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "BNB-USD",
-      "price": 434.92999267578125,
-      "open": 434.92999267578125,
-      "high": 434.92999267578125,
-      "low": 434.92999267578125,
+      "price": 437.0799865722656,
+      "open": 437.0799865722656,
+      "high": 437.0799865722656,
+      "low": 437.0799865722656,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 954.8583374023438,
       "year_low": 407.5902099609375,
       "previous_close": 430.0,
       "currency": "USD",
-      "pct_change": 1.1465099246002808
+      "pct_change": 1.646508505178046
     },
     {
       "id": "SOL",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "SOL-USD",
-      "price": 55.939998626708984,
-      "open": 55.939998626708984,
-      "high": 55.939998626708984,
-      "low": 55.939998626708984,
+      "price": 56.959999084472656,
+      "open": 56.959999084472656,
+      "high": 56.959999084472656,
+      "low": 56.959999084472656,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 148.21600341796875,
-      "year_low": 53.32746124267578,
+      "year_low": 53.00337600708008,
       "previous_close": 54.150001525878906,
       "currency": "USD",
-      "pct_change": 3.305627055198923
+      "pct_change": 5.189284357177382
     },
     {
       "id": "XRP",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "XRP-USD",
-      "price": 0.753600001335144,
-      "open": 0.753600001335144,
-      "high": 0.753600001335144,
-      "low": 0.753600001335144,
+      "price": 0.7617999911308289,
+      "open": 0.7617999911308289,
+      "high": 0.7617999911308289,
+      "low": 0.7617999911308289,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 2.410264015197754,
       "year_low": 0.6842629909515381,
       "previous_close": 0.732699990272522,
       "currency": "USD",
-      "pct_change": 2.85246503891019
+      "pct_change": 3.971612016465742
     },
     {
       "id": "TON",
@@ -996,7 +996,7 @@
       "high": 0.0013682193821296096,
       "low": 0.0013682193821296096,
       "volume": 0.0,
-      "ts": "2026-12-17T06:50:00+00:00",
+      "ts": "2026-12-17T13:57:00+00:00",
       "year_high": 0.009100999683141708,
       "year_low": 0.0011780000058934093,
       "previous_close": 0.0013682193821296096,
@@ -1008,85 +1008,85 @@
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "ADA-USD",
-      "price": 0.12506000697612762,
-      "open": 0.12506000697612762,
-      "high": 0.12506000697612762,
-      "low": 0.12506000697612762,
+      "price": 0.12785999476909637,
+      "open": 0.12785999476909637,
+      "high": 0.12785999476909637,
+      "low": 0.12785999476909637,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 0.43573498725891113,
       "year_low": 0.11373800039291382,
       "previous_close": 0.1204800009727478,
       "currency": "USD",
-      "pct_change": 3.8014657755653714
+      "pct_change": 6.125492809398225
     },
     {
       "id": "DOGE",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "DOGE-USD",
-      "price": 0.04546000063419342,
-      "open": 0.04546000063419342,
-      "high": 0.04546000063419342,
-      "low": 0.04546000063419342,
+      "price": 0.04583999887108803,
+      "open": 0.04583999887108803,
+      "high": 0.04583999887108803,
+      "low": 0.04583999887108803,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 0.15609100461006165,
       "year_low": 0.04182000085711479,
       "previous_close": 0.04402000084519386,
       "currency": "USD",
-      "pct_change": 3.271239803160464
+      "pct_change": 4.134479761358012
     },
     {
       "id": "TRX",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "TRX-USD",
-      "price": 0.2790391743183136,
-      "open": 0.2790391743183136,
-      "high": 0.2790391743183136,
-      "low": 0.2790391743183136,
+      "price": 0.27909836173057556,
+      "open": 0.27909836173057556,
+      "high": 0.27909836173057556,
+      "low": 0.27909836173057556,
       "volume": 0.0,
-      "ts": "2026-12-17T06:50:00+00:00",
+      "ts": "2026-12-17T13:57:00+00:00",
       "year_high": 0.37633201479911804,
       "year_low": 0.25430798530578613,
-      "previous_close": 0.2799120843410492,
+      "previous_close": 0.2798754572868347,
       "currency": "USD",
-      "pct_change": -0.3118514960833263
+      "pct_change": -0.2776576280723142
     },
     {
       "id": "AVAX",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "AVAX-USD",
-      "price": 5.861000061035156,
-      "open": 5.861000061035156,
-      "high": 5.861000061035156,
-      "low": 5.861000061035156,
+      "price": 5.942999839782715,
+      "open": 5.942999839782715,
+      "high": 5.942999839782715,
+      "low": 5.942999839782715,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 14.910004615783691,
       "year_low": 5.0437798500061035,
       "previous_close": 5.678999900817871,
       "currency": "USD",
-      "pct_change": 3.204792452823857
+      "pct_change": 4.648704764492484
     },
     {
       "id": "SHIB",
       "asset_class": "crypto",
       "source": "yfinance",
       "query": "SHIB-USD",
-      "price": 3.150000111418194e-06,
-      "open": 3.150000111418194e-06,
-      "high": 3.150000111418194e-06,
-      "low": 3.150000111418194e-06,
+      "price": 3.189999915775843e-06,
+      "open": 3.189999915775843e-06,
+      "high": 3.189999915775843e-06,
+      "low": 3.189999915775843e-06,
       "volume": 0.0,
-      "ts": "2026-12-17T06:52:00+00:00",
+      "ts": "2026-12-17T13:58:00+00:00",
       "year_high": 9.999999747378752e-06,
       "year_low": 3.000000106112566e-06,
       "previous_close": 3.079999942201539e-06,
       "currency": "USD",
-      "pct_change": 2.2727328094240162
+      "pct_change": 3.571427780471903
     }
   ]
 }
